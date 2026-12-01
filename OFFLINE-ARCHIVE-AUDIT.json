@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "version": "0.2.19",
+  "visibility": "public",
+  "source_fingerprint": "36cd348b59ec62ce8eed18732c38a2bbcbadd978f26b6fd14b7f0429c65b06ab",
+  "source_zip_sha256": "93e8132cffd44ab1148112cc4d770dfd6a3a3d7f218086d3d3f5f89a1377089c",
+  "frontend_source_fingerprint": "7407d183d237207d8c5edacaee8e122552a95fac8be3812f48cc8c866bba631b",
+  "base_version": "0.2.18",
+  "images": [
+    {
+      "platform": "linux/amd64",
+      "architecture": "amd64",
+      "file": "image-linux-amd64.tar.gz",
+      "sha256": "105e3b08ac1f178af99d0c7b02ab5ccfaa8f1ebd32ee78f4e4699302cec3e120",
+      "loaded_tag": "xiaoaibooks-release:0.2.19-amd64",
+      "image_id": "sha256:ad69feef574f38c671d3d104f1018b4e4755f42477615a2bfb88bfc711cdf270",
+      "oci_manifest_digest": "sha256:565626c97e9dace418e655ec7cf98022c388422b2e40390bdd5e4442d8296852",
+      "validated_legacy_docker_records": 59,
+      "previous_archive_sha256": "757e23729329f893fe90b342571733982eff73b00fe7b5f72450aa1fc9962485",
+      "previous_config_digest": "sha256:03e0b3374b360fad20da5e86019a5d0c833e7c8c2084d4df2b76904f2e2e6e3b",
+      "verified_previous_layers": 54,
+      "verified_total_layers": 59,
+      "scanned_layer_members": 21664,
+      "backend_files": 39,
+      "dist_files": 13,
+      "frontend_source_sha256": "c2633dd6ce7b14a49c003733abb0f6a69976d97182238f3f59ab7d79a3d25abb",
+      "private_paths_and_app_content_checked": true,
+      "exact_source_and_dist_verified": true
+    },
+    {
+      "platform": "linux/arm64",
+      "architecture": "arm64",
+      "file": "image-linux-arm64.tar.gz",
+      "sha256": "67321bd98ba85806c3d63cf6672897185849719fa829b8a96d76f446b1f9ea9c",
+      "loaded_tag": "xiaoaibooks-release:0.2.19-arm64",
+      "image_id": "sha256:5f485f7f4c2d30f236a7a0fca24cef95d1e5bc0fe166dcf81b5fa1fb93ed69f8",
+      "oci_manifest_digest": "sha256:91a4f04bbfb9bf20ede299f4cda8726a1dc9c5d661bd7907f959782154a27e2a",
+      "validated_legacy_docker_records": 0,
+      "previous_archive_sha256": "c628017e86dbd8ad1c8b69ba78cf675b2c426ef782a594a54020853c1098015c",
+      "previous_config_digest": "sha256:8077d5c9336fb01277d4dc2302b2fb7af54ef6617f87ded3541ecaca0a634151",
+      "verified_previous_layers": 37,
+      "verified_total_layers": 41,
+      "scanned_layer_members": 21068,
+      "backend_files": 39,
+      "dist_files": 13,
+      "frontend_source_sha256": "c2633dd6ce7b14a49c003733abb0f6a69976d97182238f3f59ab7d79a3d25abb",
+      "private_paths_and_app_content_checked": true,
+      "exact_source_and_dist_verified": true
+    }
+  ],
+  "scope": "Offline archive integrity and privacy checks only",
+  "verified_at": "2026-12-01T08:18:18.246727+00:00"
+}

@@ -1,6 +1,7 @@
 services:
   app:
-    image: ghcr.io/xudong7587/xiaoaibooks:0.2.16
+    image: "xiaoaibooks-release:0.2.19-${XIAOAIBOOKS_ARCH:?Set XIAOAIBOOKS_ARCH to amd64 or arm64}"
+    pull_policy: never
     container_name: xiaoaibooks
     ports:
       - "18765:18765" # 左侧为 NAS 端口

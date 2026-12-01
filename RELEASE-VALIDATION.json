@@ -1,31 +1,35 @@
 {
-  "version": "0.2.16",
-  "source_fingerprint": "f8146a66ea24a61e2c09ee7bcdf8cbc0410d57555b8000913f6b7eaa638edf63",
+  "version": "0.2.19",
+  "source_fingerprint": "36cd348b59ec62ce8eed18732c38a2bbcbadd978f26b6fd14b7f0429c65b06ab",
   "local_verification": {
     "command": "scripts/verify-local.sh",
-    "backend_tests": 811,
-    "frontend_tests": 35,
-    "browser_viewport_widths_px": [
-      320,
-      390,
-      700,
-      900,
-      1440
-    ],
-    "appearance_combinations": 480,
-    "standalone_web_app_install_and_launch_in_isolated_chromium": true,
-    "physical_phone_installation_verified": false
+    "backend_tests": 847,
+    "frontend_tests": 38
   },
-  "image_audits": {
-    "linux/amd64": {
-      "checks": 170,
-      "fresh_start_and_restart": true
-    },
+  "image_runtime_smoke": {
     "linux/arm64": {
-      "checks": 134,
+      "checks": 161,
       "fresh_start_and_restart": true
     }
   },
-  "artifact_publication_workflow": "Verify and publish locally built archives",
+  "offline_image_audit": {
+    "linux/amd64": {
+      "layers_checked": 59,
+      "prior_version_layers_verified": 54,
+      "archive_members_scanned": 21664,
+      "exact_backend_and_frontend_verified": true,
+      "private_paths_and_app_content_checked": true
+    },
+    "linux/arm64": {
+      "layers_checked": 41,
+      "prior_version_layers_verified": 37,
+      "archive_members_scanned": 21068,
+      "exact_backend_and_frontend_verified": true,
+      "private_paths_and_app_content_checked": true
+    }
+  },
+  "archive_audit_proof_sha256": "0de045bdda9764e317b1f47485b9f3c6244b69fcc23477f8fcc3fd033db5756c",
+  "artifact_publication_workflow": "Publish locally verified release images",
+  "validated_against_existing_publisher": true,
   "cloud_image_build": false
 }
