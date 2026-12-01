@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "version": "0.2.16",
-  "release_tag": "v0.2.16",
-  "source_fingerprint": "f8146a66ea24a61e2c09ee7bcdf8cbc0410d57555b8000913f6b7eaa638edf63",
+  "version": "0.2.19",
+  "release_tag": "v0.2.19",
+  "source_fingerprint": "36cd348b59ec62ce8eed18732c38a2bbcbadd978f26b6fd14b7f0429c65b06ab",
   "image_id_semantics": "SHA256 of exact Docker archive Config JSON bytes",
   "images": [
     {
       "platform": "linux/amd64",
       "architecture": "amd64",
       "file": "image-linux-amd64.tar.gz",
-      "sha256": "fb09f77d7be585694b6e22703336459ee9b9248b780962b2267bb958aa1639b6",
-      "loaded_tag": "xiaoaibooks-release:0.2.16-amd64",
-      "image_id": "sha256:091edfd4ecc43a799be666fed74cd6cab39569d149a327120b6ab9056f6a16f6"
+      "sha256": "105e3b08ac1f178af99d0c7b02ab5ccfaa8f1ebd32ee78f4e4699302cec3e120",
+      "loaded_tag": "xiaoaibooks-release:0.2.19-amd64",
+      "image_id": "sha256:ad69feef574f38c671d3d104f1018b4e4755f42477615a2bfb88bfc711cdf270"
     },
     {
       "platform": "linux/arm64",
       "architecture": "arm64",
       "file": "image-linux-arm64.tar.gz",
-      "sha256": "bff72d3f37c1ce0fbd8cfc50b1e3171555646bd3c964bdc000cd63752ef151e2",
-      "loaded_tag": "xiaoaibooks-release:0.2.16-arm64",
-      "image_id": "sha256:b6712819a4743fc9bd23ccf586593916dbeecad4df1b80b88c76bc3d43667b81"
+      "sha256": "67321bd98ba85806c3d63cf6672897185849719fa829b8a96d76f446b1f9ea9c",
+      "loaded_tag": "xiaoaibooks-release:0.2.19-arm64",
+      "image_id": "sha256:5f485f7f4c2d30f236a7a0fca24cef95d1e5bc0fe166dcf81b5fa1fb93ed69f8"
     }
   ]
 }
